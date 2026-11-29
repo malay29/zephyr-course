@@ -1,0 +1,8 @@
+<testsuites>
+	<testsuite name="qemu_x86/atom" timestamp="2026-11-29T12:58:11.347665" time="142.55" tests="1" failures="0" errors="0" skipped="0">
+		<properties>
+			<property name="version" value="v4.2.0" />
+		</properties>
+		<testcase classname="qemu_x86/atom:homework.unit.ring_buf" name="homework.unit.ring_buf" time="142.55" />
+	</testsuite>
+</testsuites>
